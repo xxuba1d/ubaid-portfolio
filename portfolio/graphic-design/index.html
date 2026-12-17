@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Graphic design &amp; branding — Ubaid Portfolio</title>
+  <meta name="description" content="Brand identities, packaging, social media graphics, banners and posters.">
+  <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" as="font" href="../../assets/fonts/inter-tight.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="../../assets/fonts/instrument-serif-italic.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script src="../../assets/site.js" defer></script>
+</head>
+<body id="top">
+  <header class="wrap">
+    <a class="logo" href="../../index.html" aria-label="Ubaid home">UBA<span>I</span>D</a>
+    <nav id="links" aria-label="Main">
+      <a href="../../index.html#work">Work</a>
+      <a href="../../portfolio/index.html" aria-current="true">Portfolio</a>
+      <a href="../../index.html#skills">Skills</a>
+      <a href="../../index.html#about">About</a>
+    </nav>
+    <a class="pill black" href="#contact">Start a project</a>
+    <button aria-controls="links" aria-expanded="false" id="toggle">Menu</button>
+  </header>
+  <main>
+    <section class="wrap gallery">
+      <div class="label">Portfolio</div>
+      <h1>Graphic design <em>&amp; branding.</em></h1>
+      <nav class="filters" aria-label="Portfolio categories">
+        <a href="../../portfolio/index.html">All work</a>
+        <a href="../../portfolio/web-design/index.html">Web design</a>
+        <a href="../../portfolio/graphic-design/index.html" aria-current="page">Graphic design &amp; branding</a>
+        <a href="../../portfolio/ui-ux-design/index.html">UI/UX design</a>
+        <a href="../../portfolio/marketing-content/index.html">Marketing &amp; content</a>
+      </nav>
+      <div class="grid">
+        <button class="project" data-category="graphic-design" aria-label="View Moro Coffee" aria-haspopup="dialog">
+          <span class="art" role="img" aria-label="Yellow coffee bags with the dark green Moro wordmark">
+            <span class="composition"><img src="../../assets/images/graphic.webp" width="1086" height="1448" alt="" loading="lazy"></span>
+          </span>
+          <span class="project-name">Moro Coffee</span>
+          <span class="kind">Brand identity &amp; packaging</span>
+          <span class="desc" hidden>A bold green wordmark and a stripe pattern give these yellow coffee bags a recognizable identity, even at a distance.</span>
+        </button>
+        <button class="project" data-category="graphic-design" aria-label="View Sen" aria-haspopup="dialog">
+          <span class="art" role="img" aria-label="Letterpress tea house stationery on a wooden table">
+            <span class="composition"><img src="../../assets/images/paper.webp" width="1086" height="1448" alt="" loading="lazy"></span>
+          </span>
+          <span class="project-name">Sen</span>
+          <span class="kind">Tea house identity</span>
+          <span class="desc" hidden>A single brushstroke links the menu, correspondence cards and envelopes. Sage, burgundy and warm ivory give each piece its own place in the set.</span>
+        </button>
+        <button class="project" data-category="graphic-design" aria-label="View Velo" aria-haspopup="dialog">
+          <span class="art bottom" role="img" aria-label="Blue and white Velo cycling posters on a concrete wall">
+            <span class="composition"><img src="../../assets/images/graphic.webp" width="1086" height="1448" alt="" loading="lazy"></span>
+          </span>
+          <span class="project-name">Velo</span>
+          <span class="kind">Festival posters</span>
+          <span class="desc" hidden>Slanted type and a wheel motif give the cycling festival a sense of speed across two poster designs.</span>
+        </button>
+        <button class="project" data-category="graphic-design" aria-label="View Fold" aria-haspopup="dialog">
+          <span class="art bottom" role="img" aria-label="Monochrome fashion cover with blue typography">
+            <span class="composition"><img src="../../assets/images/paper.webp" width="1086" height="1448" alt="" loading="lazy"></span>
+          </span>
+          <span class="project-name">Fold</span>
+          <span class="kind">Magazine art direction</span>
+          <span class="desc" hidden>The pale blue masthead doubles as a frame for a black-and-white portrait. The only other marks on the cover are the issue number and barcode.</span>
+        </button>
+        <button class="project" data-category="graphic-design" aria-label="View Maré" aria-haspopup="dialog">
+          <span class="art" role="img" aria-label="Three illustrated sardine tins on a turquoise surface">
+            <span class="composition"><img src="../../assets/images/summer.webp" width="1086" height="1448" alt="" loading="lazy"></span>
+          </span>
+          <span class="project-name">Maré</span>
+          <span class="kind">Illustrated packaging</span>
+          <span class="desc" hidden>The fish stays in the same position on each tin. A lemon, a flower or a change of color distinguishes varieties on the shelf.</span>
+        </button>
+      </div>
+    </section>
+
+    <dialog aria-labelledby="projectTitle">
+      <div class="viewer">
+        <div class="row"><span class="count"></span><button class="close" autofocus>Close</button></div>
+        <div class="stage"></div>
+        <button class="motion" hidden>Play animation</button>
+        <div class="row details">
+          <h2 id="projectTitle" aria-live="polite"></h2>
+          <div class="controls">
+            <button class="prev">Previous</button>
+            <button class="next">Next</button>
+          </div>
+        </div>
+        <p></p>
+      </div>
+    </dialog>
+  </main>
+  <footer class="dark" id="contact">
+    <div class="wrap">
+      <div class="label">Contact</div>
+      <h2>Have a project <em>in mind?</em></h2>
+      <div class="contact-actions">
+        <a class="pill red" href="mailto:m.ubayyd@gmail.com"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+  <rect x="2" y="4.5" width="20" height="15" rx="3"/>
+  <path d="m3 6 9 7 9-7"/>
+</svg> Hit me up</a>
+        <a class="pill outline whatsapp" href="https://wa.me/923132735515" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="currentColor">
+  <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3.7 17.1a9.8 9.8 0 1 1 3.5 3.3L2 21.9z"/>
+  <path d="M8.4 6.8c.3 0 .5.1.7.5l1.1 2.5c.1.3 0 .6-.2.8l-.8 1c-.15.18-.13.36-.02.56.78 1.41 1.97 2.43 3.53 3.07.22.1.42.1.59-.1l1.1-1.38c.19-.24.4-.32.7-.21l2.43 1.17c.34.17.4.31.36.68-.08 1.27-1.13 2.44-2.78 2.44-3.39 0-9.07-4.89-9.07-8.35 0-1.1.6-2 1.22-2.48.31-.24.62-.2 1.14-.2Z"/>
+</svg> WhatsApp</a>
+      </div>
+      <div class="row"><a class="logo" href="../../index.html" aria-label="Ubaid home">UBA<span>I</span>D</a><a href="#top">Back to top</a></div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web design — Ubaid Portfolio</title>
+  <meta name="description" content="Responsive websites and landing pages with clear layouts and calls to action.">
+  <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" as="font" href="../../assets/fonts/inter-tight.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="../../assets/fonts/instrument-serif-italic.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script src="../../assets/site.js" defer></script>
+</head>
+<body id="top">
+  <header class="wrap">
+    <a class="logo" href="../../index.html" aria-label="Ubaid home">UBA<span>I</span>D</a>
+    <nav id="links" aria-label="Main">
+      <a href="../../index.html#work">Work</a>
+      <a href="../../portfolio/index.html" aria-current="true">Portfolio</a>
+      <a href="../../index.html#skills">Skills</a>
+      <a href="../../index.html#about">About</a>
+    </nav>
+    <a class="pill black" href="#contact">Start a project</a>
+    <button aria-controls="links" aria-expanded="false" id="toggle">Menu</button>
+  </header>
+  <main>
+    <section class="wrap gallery">
+      <div class="label">Portfolio</div>
+      <h1>Web <em>design.</em></h1>
+      <nav class="filters" aria-label="Portfolio categories">
+        <a href="../../portfolio/index.html">All work</a>
+        <a href="../../portfolio/web-design/index.html" aria-current="page">Web design</a>
+        <a href="../../portfolio/graphic-design/index.html">Graphic design &amp; branding</a>
+        <a href="../../portfolio/ui-ux-design/index.html">UI/UX design</a>
+        <a href="../../portfolio/marketing-content/index.html">Marketing &amp; content</a>
+      </nav>
+      <div class="grid">
+        <button class="project" data-category="web-design" aria-label="View Sonora" aria-haspopup="dialog">
+          <span class="art" role="img" aria-label="Red over-ear headphones on the Sonora storefront">
+            <span class="composition"><img src="../../assets/images/web.webp" width="1086" height="1448" alt="" loading="lazy"></span>
+          </span>
+          <span class="project-name">Sonora</span>
+          <span class="kind">E-commerce website</span>
+          <span class="desc" hidden>An oversized close-up lets shoppers see the texture of the ear cushions. The white buttons stand out against a single shade of red.</span>
+        </button>
+        <button class="project" data-category="web-design" aria-label="View Ridgeline" aria-haspopup="dialog">
+          <span class="art ridge" role="img" aria-label="Trail guide over a photograph of the Dolomites">
+            <span class="composition"><img src="../../assets/images/field.webp" width="1086" height="1448" alt="" loading="lazy"><svg class="poster" aria-hidden="true" viewBox="0 0 1080 720" fill="#ffffed" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="1080" height="720" rx="0" fill="#00160a38" /><path d="M48 75l22-39 9 16-13 23zm26 0 19-33 19 33z"/><text x="124" y="72" font-size="36" font-family="Tight, sans-serif" font-weight="680" letter-spacing="-1.5">Ridgeline</text><text x="605" y="65" font-size="20" font-family="Inter, sans-serif" font-weight="450" >Routes</text><text x="735" y="65" font-size="20" font-family="Inter, sans-serif" font-weight="450" >Our guides</text><rect x="897" y="30" width="138" height="51" rx="25" fill="#edff87" /><text x="966" y="63" font-size="18" font-family="Inter, sans-serif" font-weight="620" text-anchor="middle" fill="#1a2415">Book a trip</text><text x="54" y="320" font-size="17" font-family="Inter, sans-serif" font-weight="600" letter-spacing="2" fill="#eeff93">DOLOMITES   /   ITALY</text><text x="45" y="440" font-size="134" font-family="Tight, sans-serif" font-weight="640" letter-spacing="-7">Above the</text><text x="45" y="552" font-size="134" font-family="Tight, sans-serif" font-weight="640" letter-spacing="-7">tree line.</text><rect x="53" y="607" width="971" height="1" rx="0" fill="#ffffff88" /><text x="54" y="662" font-size="28" font-family="Inter, sans-serif" font-weight="580" >12.4 km</text><text x="220" y="662" font-size="28" font-family="Inter, sans-serif" font-weight="580" >↑ 860 m</text><text x="414" y="662" font-size="28" font-family="Inter, sans-serif" font-weight="580" >5 hours</text><text x="1026" y="662" font-size="24" font-family="Inter, sans-serif" font-weight="560" text-anchor="end">Explore route</text></svg></span>
+          </span>
+          <span class="project-name">Ridgeline</span>
+          <span class="kind">Guided hiking website</span>
+          <span class="desc" hidden>Trail distance, elevation and duration sit next to the booking link so hikers can judge the route before they commit.</span>
+        </button>
+        <button class="project" data-category="web-design" aria-label="View Forma" aria-haspopup="dialog">
+          <span class="art bottom" role="img" aria-label="Forma homepage with a concrete house overlooking the hills at sunset">
+            <span class="composition"><img src="../../assets/images/web.webp" width="1086" height="1448" alt="" loading="lazy"></span>
+          </span>
+          <span class="project-name">Forma</span>
+          <span class="kind">Architecture portfolio</span>
+          <span class="desc" hidden>A full-width photograph, delicate type and minimal navigation give an architecture studio’s projects room to breathe.</span>
+        </button>
+        <button class="project" data-category="web-design" aria-label="View Luma" aria-haspopup="dialog">
+          <span class="art luma" role="img" aria-label="Cobalt table lamp and a compact product selector">
+            <span class="composition"><svg class="poster" aria-hidden="true" viewBox="0 0 1080 720" fill="#142646" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="1080" height="720" rx="0" fill="#faf9f5" /><svg x="0" y="0" width="595" height="720" viewBox="0 3 1086 718" preserveAspectRatio="xMidYMid slice" overflow="hidden"><image href="../../assets/images/studio.webp" x="0" y="0" width="1086" height="1448"/></svg><text x="38" y="78" font-size="64" font-family="Tight, sans-serif" font-weight="740" letter-spacing="-4">luma®</text><text x="646" y="67" font-size="20" font-family="Inter, sans-serif" font-weight="580" >Lighting</text><text x="775" y="67" font-size="20" font-family="Inter, sans-serif" font-weight="450" >Story</text><text x="1035" y="67" font-size="20" font-family="Inter, sans-serif" font-weight="560" text-anchor="end">Bag  (0)</text><text x="643" y="218" font-size="17" font-family="Inter, sans-serif" font-weight="600" letter-spacing="2" >TABLE LAMPS</text><text x="640" y="315" font-size="96" font-family="Tight, sans-serif" font-weight="620" letter-spacing="-5">N° 02</text><text x="1035" y="310" font-size="34" font-family="Inter, sans-serif" font-weight="510" text-anchor="end">$185</text><text x="643" y="370" font-size="23" font-family="Inter, sans-serif" font-weight="450" >A soft pool of light for a bedside</text><text x="643" y="401" font-size="23" font-family="Inter, sans-serif" font-weight="450" >table or reading nook.</text><rect x="643" y="444" width="392" height="1" rx="0" fill="#bec3c7" /><text x="643" y="493" font-size="21" font-family="Inter, sans-serif" font-weight="570" >Finish</text><text x="1035" y="493" font-size="21" font-family="Inter, sans-serif" font-weight="480" text-anchor="end">Cobalt blue</text><rect x="645" y="521" width="53" height="53" rx="27" fill="none" stroke="#163681" stroke-width="2"/><circle cx="671" cy="548" r="21" fill="#123dae"/><circle cx="740" cy="548" r="21" fill="#c84a29"/><circle cx="809" cy="548" r="21" fill="#eadcbb"/><circle cx="878" cy="548" r="21" fill="#33302c"/><rect x="643" y="610" width="392" height="66" rx="6" fill="#142646" /><text x="839" y="652" font-size="22" font-family="Inter, sans-serif" font-weight="550" text-anchor="middle" fill="white">Add to bag</text></svg></span>
+          </span>
+          <span class="project-name">Luma</span>
+          <span class="kind">Lighting shop</span>
+          <span class="desc" hidden>The selected finish sets the background color. A short product description and color swatches sit beside the lamp, keeping the add-to-bag action in view.</span>
+        </button>
+        <button class="project" data-category="web-design" aria-label="View Pasta Club" aria-haspopup="dialog">
+          <span class="art bottom pasta" role="img" aria-label="Cream and tomato red restaurant homepage with a plate of pasta">
+            <span class="composition"><svg class="poster" aria-hidden="true" viewBox="0 0 1080 720" fill="#a22b14" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="1080" height="720" rx="0" fill="#fff0cd" /><svg x="537" y="102" width="543" height="618" viewBox="0 727 1086 718" preserveAspectRatio="xMidYMid slice" overflow="hidden"><image href="../../assets/images/field.webp" x="0" y="0" width="1086" height="1448"/></svg><text x="37" y="66" font-size="46" font-family="Instrument, serif" font-weight="400" font-style="italic">Pasta Club</text><text x="614" y="61" font-size="21" font-family="Inter, sans-serif" font-weight="570" >Menu</text><text x="725" y="61" font-size="21" font-family="Inter, sans-serif" font-weight="570" >Find us</text><rect x="853" y="23" width="193" height="56" rx="28" fill="#a22b14" /><text x="949" y="59" font-size="21" font-family="Inter, sans-serif" font-weight="560" text-anchor="middle" fill="#fff0cd">Book a table</text><rect x="0" y="101" width="1080" height="1" rx="0" fill="#a22b14" /><text x="270" y="196" font-size="17" font-family="Inter, sans-serif" font-weight="600" letter-spacing="2" text-anchor="middle">A NEIGHBOURHOOD TRATTORIA</text><text x="268" y="369" font-size="190" font-family="Instrument, serif" font-weight="400" text-anchor="middle" letter-spacing="-5">Pasta</text><text x="263" y="511" font-size="184" font-family="Instrument, serif" font-weight="400" text-anchor="middle" font-style="italic">Club</text><rect x="139" y="561" width="256" height="62" rx="31" fill="none" stroke="#a22b14" stroke-width="2"/><text x="267" y="600" font-size="22" font-family="Inter, sans-serif" font-weight="590" text-anchor="middle">See today’s menu</text><text x="267" y="682" font-size="18" font-family="Inter, sans-serif" font-weight="510" text-anchor="middle">Tuesday – Sunday    /    12–10 pm</text></svg></span>
+          </span>
+          <span class="project-name">Pasta Club</span>
+          <span class="kind">Restaurant website</span>
+          <span class="desc" hidden>A close-up of the house rigatoni sets the tone. The menu, opening hours and a table reservation are all one tap away.</span>
+        </button>
+      </div>
+    </section>
+
+    <dialog aria-labelledby="projectTitle">
+      <div class="viewer">
+        <div class="row"><span class="count"></span><button class="close" autofocus>Close</button></div>
+        <div class="stage"></div>
+        <button class="motion" hidden>Play animation</button>
+        <div class="row details">
+          <h2 id="projectTitle" aria-live="polite"></h2>
+          <div class="controls">
+            <button class="prev">Previous</button>
+            <button class="next">Next</button>
+          </div>
+        </div>
+        <p></p>
+      </div>
+    </dialog>
+  </main>
+  <footer class="dark" id="contact">
+    <div class="wrap">
+      <div class="label">Contact</div>
+      <h2>Have a project <em>in mind?</em></h2>
+      <div class="contact-actions">
+        <a class="pill red" href="mailto:m.ubayyd@gmail.com"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+  <rect x="2" y="4.5" width="20" height="15" rx="3"/>
+  <path d="m3 6 9 7 9-7"/>
+</svg> Hit me up</a>
+        <a class="pill outline whatsapp" href="https://wa.me/923132735515" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="currentColor">
+  <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3.7 17.1a9.8 9.8 0 1 1 3.5 3.3L2 21.9z"/>
+  <path d="M8.4 6.8c.3 0 .5.1.7.5l1.1 2.5c.1.3 0 .6-.2.8l-.8 1c-.15.18-.13.36-.02.56.78 1.41 1.97 2.43 3.53 3.07.22.1.42.1.59-.1l1.1-1.38c.19-.24.4-.32.7-.21l2.43 1.17c.34.17.4.31.36.68-.08 1.27-1.13 2.44-2.78 2.44-3.39 0-9.07-4.89-9.07-8.35 0-1.1.6-2 1.22-2.48.31-.24.62-.2 1.14-.2Z"/>
+</svg> WhatsApp</a>
+      </div>
+      <div class="row"><a class="logo" href="../../index.html" aria-label="Ubaid home">UBA<span>I</span>D</a><a href="#top">Back to top</a></div>
+    </div>
+  </footer>
+</body>
+</html>
